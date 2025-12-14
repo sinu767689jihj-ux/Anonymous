@@ -1,0 +1,29 @@
+interface Srinu
+{
+    void family();
+    void friends();
+}
+public class Anonymous{
+    public static void main(String[] args)
+    {
+        Srinu s=new Srinu() {
+
+              public void family()
+                {
+                    System.out.println("Family Memebers:Father,Mother,Sister");
+                    System.out.println("Father:Lakshmi Narayana:");
+                    System.out.println("Mother:Sumalatha");
+                    System.out.println("Sister:Lakshmi padma priya");
+                }
+                public void friends()
+                {
+                    System.out.println("Friends:Raja,Mahendra,manideepak");
+                    System.out.println("Raja:Software Enginner");
+                    System.out.println("Mahendra:Software Enginner");
+                    System.out.println("Manideepak:B.tech Student");
+                }
+            };
+            s.family();
+            s.friends();
+        }
+    }
